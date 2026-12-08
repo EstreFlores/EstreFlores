@@ -1,73 +1,67 @@
 <div align="center">
 
   <!-- Banner superior con ola y degradado morado/rojo/negro -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161124,50:6a1b4d,100:c9184a&height=155§ion=header&text=Hola!%20Soy%20Estrella%20Flores&fontSize=36&fontColor=ffffff&fontAlignY=42" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161124,50:6a1b4d,100:c9184a&height=155§ion=header&text=Holiis!%20Soy%20Estrella%20Flores💕&fontSize=36&fontColor=ffffff&fontAlignY=42" width="100%"/>
 
   <br/>
 
-  <!-- Ilustración / GIF animado desde tu carpeta assets (cambia el nombre si subes tu .gif real con parpadeo) -->
-  <div align="center">
-    <img src="assets/estredev_pixel_chibi.gif.png" width="100%" alt="EstreDev pixel art">
-  </div>
+<div align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=FF758F&center=true&vCenter=true&repeat=true&width=780&height=50&lines=Ing+en+Sistemas+Computacionales;Programadora+Jr;Desarrolladora+Front-End"
+    alt="Headline"
+  />
+</div>
+
+<!-- EstreDev | Animated Pixel Art Banner -->
+<p align="center">
+  <a href="https://github.com/EstreFlores">
+    <img
+      src="./assets/estredev_pixel_chibi.gif"
+      alt="EstreDev - Pixel art animado con mis Chihuahuas"
+      width="100%"
+    />
+  </a>
+</p>
 
   <br/><br/>
 
-  <!-- Badges de perfil -->
-  <p>
-    <img src="https://komarev.com/ghpvc/?username=EstreFlores&style=for-the-badge&color=9d4edd&label=PROFILE+VIEWS" alt="Profile views"/>
-    <img src="https://img.shields.io/badge/STATUS-Open%20to%20Projects-d90429?style=for-the-badge" alt="Status"/>
-    <img src="https://img.shields.io/badge/BASE-Tantoyuca%2C%20Ver.-5a189a?style=for-the-badge" alt="Location"/>
-  </p>
+ <!-- Badges de perfil -->
+<p>
+  <img src="https://komarev.com/ghpvc/?username=EstreFlores&style=for-the-badge&color=9d4edd&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://img.shields.io/badge/ROLE-Front--End%20%26%20Full--Stack-e056a0?style=for-the-badge" alt="Role"/>
+  <img src="https://img.shields.io/badge/STATUS-Open%20to%20Projects-ff4d6d?style=for-the-badge" alt="Status"/>
+  <img src="https://img.shields.io/badge/BASE-Tantoyuca%2C%20Ver.-7209b7?style=for-the-badge" alt="Location"/>
+</p>
+
+</div>
 
 </div>
 
 <br/>
 
-<!-- 📸 GALERÍA DESTACADA: Tú, tus perritos y tus dibujitos -->
-<div align="center">
-  <table width="100%">
-    <tr>
-      <td align="center" width="33.3%" bgcolor="#161124">
-        <br/>
-        <img src="assets/yo.jpg" alt="Estrella" width="185"/>
-        <br/><br/>
-        <b>✨ Yo en modo dev</b><br/>
-        <sub><sup>Café, código y buena vibra</sup></sub>
-        <br/><br/>
-      </td>
-      <td align="center" width="33.3%" bgcolor="#161124">
-        <br/>
-        <img src="assets/perritos.jpg" alt="Perritos" width="185"/>
-        <br/><br/>
-        <b>🐾 Mis perritos</b><br/>
-        <sub><sup>El equipo que más alegra mis días</sup></sub>
-        <br/><br/>
-      </td>
-      <td align="center" width="33.3%" bgcolor="#161124">
-        <br/>
-        <img src="assets/dibujito.png" alt="Ilustración" width="185"/>
-        <br/><br/>
-        <b>🎨 Versión dibujito</b><br/>
-        <sub><sup>Ilustración / avatar personalizado</sup></sub>
-        <br/><br/>
-      </td>
-    </tr>
-  </table>
-</div>
-
-<br/>
 
 ---
 
 ## 🚀 Sobre mí
 
-Soy desarrolladora **Front-End** (con experiencia full-stack) apasionada por la programación, el diseño web y la resolución de retos tecnológicos. Me gusta crear interfaces intuitivas, cuidar la experiencia de usuario y convertir ideas en productos reales y bien estructurados.
-
-- 🌱 **Actualmente aprendiendo & profundizando:** React.js, Next.js, Angular, TypeScript, Spring Boot y Odoo.
-- 👩‍💻 **Áreas de interés:** Diseño web, desarrollo de interfaces interactivas, optimización UX/UI y enseñanza/divulgación de programación.
-- 🤝 **Lo que me motiva:** Colaborar en proyectos, aprender nuevas tecnologías y herramientas, resolver retos en equipo y compartir conocimiento.
-- 🌟 **Más sobre mí:** Fuera del código disfruto 🎵 escuchar música, 🎥 ver películas y series, 🌴 explorar la naturaleza, hacer 🎨 diseño/edición y compartir tiempo con mis perritos y haciendo 🏋️‍♀️ ejercicio.
-
+<table>
+  <tr>
+    <td valign="top" width="60%">
+      <p>Soy desarrolladora <b>Front-End</b> (con experiencia full-stack) apasionada por la programación, el diseño web y la resolución de retos tecnológicos. Me gusta crear interfaces intuitivas, cuidar la experiencia de usuario y convertir ideas en productos reales y bien estructurados.</p>
+      <ul>
+        <li>🌱 <b>Actualmente aprendiendo & profundizando:</b> React.js, Next.js, Angular, TypeScript, Spring Boot y Odoo.</li>
+        <li>👩‍💻 <b>Áreas de interés:</b> Diseño web, desarrollo de interfaces interactivas, optimización UX/UI y enseñanza/divulgación de programación.</li>
+        <li>🤝 <b>Lo que me motiva:</b> Colaborar en proyectos, aprender nuevas tecnologías y herramientas, resolver retos en equipo y compartir conocimiento.</li>
+        <li>🌟 <b>Más sobre mí:</b> Fuera del código disfruto 🎵 escuchar música, 🎥 ver películas y series, 🌴 explorar la naturaleza, hacer 🎨 diseño/edición y compartir tiempo con mis perritos y haciendo 🏋️‍♀️ ejercicio.</li>
+      </ul>
+    </td>
+    <td valign="middle" align="center" width="40%">
+      <img src="assets/perritosbebes.jpg" alt="Mis perritos chihuahuas" width="100%"/>
+      <br/>
+      <sub><sup>🐾 Mis perritos chihuahuas</sup></sub>
+    </td>
+  </tr>
+</table>
 <br/>
 
 ---
@@ -136,7 +130,7 @@ Soy desarrolladora **Front-End** (con experiencia full-stack) apasionada por la 
 
 ---
 
-## 📫 Connect with me
+## 📫 Conecta Conmigo
 
 <div align="center">
   <a href="mailto:estrellaflores550@gmail.com" target="_blank">
@@ -153,5 +147,5 @@ Soy desarrolladora **Front-End** (con experiencia full-stack) apasionada por la 
 <br/>
 
 <div align="center">
-  <sub>Hecho con 💜, café y mucho código por <b>Estrella Flores</b></sub>
+  <sub>Hecho con 💜, amor y mucho código por <b>Estrella Flores</b>💗</sub>
 </div>
