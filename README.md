@@ -1,120 +1,157 @@
-<h1 align="center">Hi , I'm Estrella Flores<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=%23C8BE25&size=25&center=true&vCenter=true&width=600&height=100&lines=Computer+Systems+Engineer;Front-End+Developer"></a>
-</p>
+  <!-- Banner superior con ola y degradado morado/rojo/negro -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161124,50:6a1b4d,100:c9184a&height=155§ion=header&text=Hola!%20Soy%20Estrella%20Flores&fontSize=36&fontColor=ffffff&fontAlignY=42" width="100%"/>
 
-<img align="right" width=300px alt="Unicorn" src="https://c.tenor.com/GN73MKBawZYAAAAi/busy-cute.gif" />
+  <br/>
 
- <img src="https://media.giphy.com/media/ObNTw8Uzwy6KQ/giphy.gif" width="30px">&nbsp;***About me***
+  <!-- Ilustración / GIF animado desde tu carpeta assets (cambia el nombre si subes tu .gif real con parpadeo) -->
+  <div align="center">
+    <img src="assets/estredev_pixel_chibi.gif.png" width="100%" alt="EstreDev pixel art">
+  </div>
 
-A front-end developer passionate about programming and solving technological challenges. I have experience in academic projects and am now seeking to broaden my professional experience to strengthen my skills and contribute to innovative solutions.
+  <br/><br/>
 
-### 🌱 Currently learning:
-- React.js
-- Angular
-- Typescript
-- Spring Boot
+  <!-- Badges de perfil -->
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=EstreFlores&style=for-the-badge&color=9d4edd&label=PROFILE+VIEWS" alt="Profile views"/>
+    <img src="https://img.shields.io/badge/STATUS-Open%20to%20Projects-d90429?style=for-the-badge" alt="Status"/>
+    <img src="https://img.shields.io/badge/BASE-Tantoyuca%2C%20Ver.-5a189a?style=for-the-badge" alt="Location"/>
+  </p>
 
-### 👩‍💻 Areas of interest:
-- Web design
-- Interactive interface development
-- User experience optimization
+</div>
 
-### 🤝 What motivates me:
-- Collaborating on open source projects
-- Learning new technologies and tools
-- Solving challenges as a team and sharing knowledge
+<br/>
 
-### 🛠️ Technical skills:
+<!-- 📸 GALERÍA DESTACADA: Tú, tus perritos y tus dibujitos -->
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td align="center" width="33.3%" bgcolor="#161124">
+        <br/>
+        <img src="assets/yo.jpg" alt="Estrella" width="185"/>
+        <br/><br/>
+        <b>✨ Yo en modo dev</b><br/>
+        <sub><sup>Café, código y buena vibra</sup></sub>
+        <br/><br/>
+      </td>
+      <td align="center" width="33.3%" bgcolor="#161124">
+        <br/>
+        <img src="assets/perritos.jpg" alt="Perritos" width="185"/>
+        <br/><br/>
+        <b>🐾 Mis perritos</b><br/>
+        <sub><sup>El equipo que más alegra mis días</sup></sub>
+        <br/><br/>
+      </td>
+      <td align="center" width="33.3%" bgcolor="#161124">
+        <br/>
+        <img src="assets/dibujito.png" alt="Ilustración" width="185"/>
+        <br/><br/>
+        <b>🎨 Versión dibujito</b><br/>
+        <sub><sup>Ilustración / avatar personalizado</sup></sub>
+        <br/><br/>
+      </td>
+    </tr>
+  </table>
+</div>
 
-<h3 align="center">Languages</h3>
+<br/>
 
-<p align="center">
- <a href="https://www.w3.org/html/" target="_blank"> 
-    <img src="https://img.shields.io/badge/html-E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="html5"/> 
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank">
-    <img src="https://img.shields.io/badge/css-1572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="css3"/>
-  </a>
-  <a href="https://www.java.com" target="_blank"> 
-    <img src="https://img.shields.io/badge/Java-007396.svg?style=for-the-badge&logo=java&logoColor=white" alt="java"/> 
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> 
-    <img src="https://img.shields.io/badge/javascript-F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="javascript"/>
-  </a>
-</p>
+---
 
-<h3 align="center">Frameworks & Libraries</h3>
-<p align="center">
- <a href="https://getbootstrap.com" target="_blank">
-    <img src="https://img.shields.io/badge/bootstrap-7952B3.svg?style=for-the-badge&logo=bootstrap&logoColor=white" alt="bootstrap"/>
-  </a>
-   <a href="https://reactjs.org/" target="_blank"> 
-    <img src="https://img.shields.io/badge/reactjs-61DAFB.svg?style=for-the-badge&logo=react&logoColor=black" alt="react"/> 
-  </a>
-  <a href="https://chakra-ui.com/" target="_blank">
-    <img src="https://img.shields.io/badge/chakraUI-319795.svg?style=for-the-badge&logo=chakraui&logoColor=white" alt="chakra-ui"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank"> 
-    <img src="https://img.shields.io/badge/typescript-3178C6.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="typescript"/>
-  </a>
-  <a href="https://angular.io/" target="_blank"> 
-    <img src="https://img.shields.io/badge/angular-DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" alt="angular"/>
-  </a>
-</p>
+## 🚀 Sobre mí
 
-<h3 align="center">Backend</h3>
-<p align="center">
-  <a href="https://nodejs.org" target="_blank"> 
-    <img src="https://img.shields.io/badge/node.js-339933.svg?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="nodejs"/> 
-  </a>
-</p>
-<h3 align="center">Database</h3>
-<p align="center">
-  <a href="https://www.mysql.com/" target="_blank"> 
-    <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="mysql"/> 
-  </a>
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank"> 
-    <img src="https://img.shields.io/badge/sql%20server-CC2927.svg?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="sql server"/> 
-  </a>
-</p>
-<h3 align="center">Cloud & Hosting:</h3>
-<p align="center">
- <a href="https://firebase.google.com/" target="_blank">
-    <img src="https://img.shields.io/badge/firebase-FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black" alt="firebase"/>
-  </a>
-  <a href="https://netlify.com/" target="_blank">
-    <img src="https://img.shields.io/badge/netlify-00C7B7.svg?style=for-the-badge&logo=netlify&logoColor=black" alt="firebase"/>
-  </a>
-</p>
-<h3 align="center">Preferred IDEs  & Tools :</h3>
-<p align="center"> 
- <a href="https://code.visualstudio.com/" target="_blank">
-    <img src="https://img.shields.io/badge/vscode-007ACC.svg?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="vsCode"/> 
-  </a>
-  <a href="https://www.jetbrains.com/" target="_blank">
-    <img src="https://img.shields.io/badge/jetbrains%20IDE-000000.svg?style=for-the-badge&logo=jetbrains&logoColor=white" alt="jetbrains" />
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://img.shields.io/badge/git-F05032.svg?style=for-the-badge&logo=git&logoColor=white" alt="git" />
-  </a>
-  <a href="https://github.com/" target="_blank">
-    <img src="https://img.shields.io/badge/github-181717.svg?style=for-the-badge&logo=github&logoColor=white" alt="github" />
-  </a>
-</p>
+Soy desarrolladora **Front-End** (con experiencia full-stack) apasionada por la programación, el diseño web y la resolución de retos tecnológicos. Me gusta crear interfaces intuitivas, cuidar la experiencia de usuario y convertir ideas en productos reales y bien estructurados.
 
-### 🌟 More about me:
-Outside the tech world, I enjoy 🎵 listening to music, 🎥 watching movies, and 🌴 exploring nature. I'm always looking for creative inspiration!
+- 🌱 **Actualmente aprendiendo & profundizando:** React.js, Next.js, Angular, TypeScript, Spring Boot y Odoo.
+- 👩‍💻 **Áreas de interés:** Diseño web, desarrollo de interfaces interactivas, optimización UX/UI y enseñanza/divulgación de programación.
+- 🤝 **Lo que me motiva:** Colaborar en proyectos, aprender nuevas tecnologías y herramientas, resolver retos en equipo y compartir conocimiento.
+- 🌟 **Más sobre mí:** Fuera del código disfruto 🎵 escuchar música, 🎥 ver películas y series, 🌴 explorar la naturaleza, hacer 🎨 diseño/edición y compartir tiempo con mis perritos y haciendo 🏋️‍♀️ ejercicio.
 
-📫 Reach me at: [estrellaflores550@gmail.com](mailto:estrellaflores550@gmail.com)  
-📂 Check out my projects: [Portfolio](https://estrellafff.netlify.app)
+<br/>
 
+---
 
-<h2> Connect with me <img src="https://github.com/oHTGo/oHTGo/blob/main/images/handshake.gif" height="35px"></h2>
+## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/5679180/79618120-0daffb80-80be-11ea-819e-d2b0fa904d07.gif" width="27px">
-  <br><br>
-</p>
+<table align="center">
+  <tr>
+    <td valign="top" width="33%">
+      <h3 align="center">🎨 Front-End & UI</h3>
+      <div align="center">
+        <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,vite&perline=3" alt="Frontend Stack"/>
+      </div>
+      <p align="center"><sub>Chakra UI · shadcn/ui · Radix · Zustand · TanStack Query</sub></p>
+    </td>
+    <td valign="top" width="33%">
+      <h3 align="center">⚙️ Back-End & DB</h3>
+      <div align="center">
+        <img src="https://skillicons.dev/icons?i=nodejs,express,python,django,java,spring,postgres,mongodb,prisma&perline=3" alt="Backend & DB Stack"/>
+      </div>
+      <p align="center"><sub>Supabase · Odoo 19 · REST APIs</sub></p>
+    </td>
+    <td valign="top" width="33%">
+      <h3 align="center">🧰 Tools, Cloud & QA</h3>
+      <div align="center">
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,netlify,aws,vitest,playwright&perline=3" alt="Tools Stack"/>
+      </div>
+      <p align="center"><sub>React Testing Library · Diseño en Canva & CapCut</sub></p>
+    </td>
+  </tr>
+</table>
 
+<br/>
+
+---
+
+## 📂 Proyectos Destacados & Portafolio
+
+- 🌐 **Portafolio Personal:** [estredev.netlify.app](https://estredev.netlify.app) — Mis proyectos, experimentos y perfil profesional.
+- 🗓️ **Gestión de Turnos (`gestion-turnos-v2`):** Aplicación web de agendamiento en Next.js con pruebas unitarias, E2E y optimización de rendimiento.
+- 💰 **Finanzas Personales:** App web en React enfocada en organización financiera con componentes modulares.
+- ⚡ **PokédexEstre:** Pokédex interactiva construida con React, TypeScript y SCSS.
+- 🧩 **Proyectos colaborativos y módulos:** Plataformas web, desarrollos en equipo y módulos a medida.
+
+> 💡 Revisa más proyectos directamente en **[GitHub (@EstreFlores)](https://github.com/EstreFlores)**.
+
+<br/>
+
+---
+
+## 📊 GitHub & Actividad
+
+<div align="center">
+  <p>
+    <a href="https://github.com/EstreFlores?tab=repositories">
+      <img src="https://img.shields.io/badge/Repositorios-Explorar%20Proyectos-8b1e3f?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios"/>
+    </a>
+    <a href="https://estredev.netlify.app">
+      <img src="https://img.shields.io/badge/Portafolio-Ver%20Web-5a189a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/>
+    </a>
+  </p>
+  <sub><sup>💡 Estadísticas en tiempo real directamente en mi perfil y repositorios de GitHub.</sup></sub>
+</div>
+
+<br/>
+
+---
+
+## 📫 Connect with me
+
+<div align="center">
+  <a href="mailto:estrellaflores550@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://github.com/EstreFlores" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://estredev.netlify.app" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-8b1e3f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</div>
+
+<br/>
+
+<div align="center">
+  <sub>Hecho con 💜, café y mucho código por <b>Estrella Flores</b></sub>
+</div>
