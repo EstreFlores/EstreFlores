@@ -52,7 +52,7 @@
         <li>🌱 <b>Actualmente aprendiendo & profundizando:</b> React.js, Next.js, Angular, TypeScript, Spring Boot y Odoo.</li>
         <li>👩‍💻 <b>Áreas de interés:</b> Diseño web, desarrollo de interfaces interactivas, optimización UX/UI y enseñanza/divulgación de programación.</li>
         <li>🤝 <b>Lo que me motiva:</b> Colaborar en proyectos, aprender nuevas tecnologías y herramientas, resolver retos en equipo y compartir conocimiento.</li>
-        <li>🌟 <b>Más sobre mí:</b> Fuera del código disfruto 🎵 escuchar música, 🎥 ver películas y series, 🌴 explorar la naturaleza, hacer 🎨 diseño/edición y compartir tiempo con mis perritos y haciendo 🏋️‍♀️ ejercicio.</li>
+        <li>🌟 <b>Más sobre mí:</b> Fuera del código disfruto 🎵 escuchar música, 🎥 ver películas y series, 🌴 explorar la naturaleza, 🏋️‍♀️ hacer ejercicio y compartir tiempo con mis perritos.</li>
       </ul>
     </td>
     <td valign="middle" align="center" width="40%">
